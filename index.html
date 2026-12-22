@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SuperOfertas: grupos de ofertas para casa e cozinha</title>
+<meta name="description" content="Grupos gratuitos com ofertas de casa e cozinha: 30% ou mais de desconto anunciado e nota mínima de 4,5.">
+<meta name="theme-color" content="#1b3a9c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231b3a9c'/><path d='M16 5 27 16 16 27 5 16z' fill='white'/><circle cx='16' cy='16' r='4' fill='%23e2412b'/></svg>">
+<style>
+:root{--cobalto:#1b3a9c;--tinta:#141d3f;--louca:#f4f7fc;--branco:#fff;--tomate:#d63a25;--linha:#c9d5ee;--suave:#4a567c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--louca);color:var(--tinta);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+[hidden]{display:none!important}
+.azulejo{height:56px;background-color:var(--cobalto);background-size:56px 56px;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56'><g fill='none' stroke='white' stroke-width='2'><path d='M28 6 50 28 28 50 6 28z'/><path d='M0 14A14 14 0 0 0 14 0M42 0a14 14 0 0 0 14 14M56 42a14 14 0 0 0-14 14M14 56A14 14 0 0 0 0 42'/></g><path d='M28 17c3 5 6 8 11 11-5 3-8 6-11 11-3-5-6-8-11-11 5-3 8-6 11-11z' fill='white'/></svg>")}
+.pagina{max-width:1040px;margin:0 auto;padding:28px 20px 48px;display:grid;gap:32px}
+.marca{font-weight:800;color:var(--cobalto);margin:0 0 12px}
+h1{font-size:clamp(2rem,7.4vw,3.5rem);line-height:1.04;letter-spacing:-.035em;font-weight:850;margin:0 0 14px;text-wrap:balance}
+.chamada{margin:0;max-width:34em;color:var(--suave)}
+#grupos{display:grid;gap:14px;margin-top:24px}
+.grupo{background:var(--branco);border:1px solid var(--linha);border-radius:10px;padding:18px}
+.grupo h2{font-size:1.3rem;letter-spacing:-.015em;line-height:1.2;margin:0 0 4px}
+.grupo p{margin:0;color:var(--suave)}
+.botoes{display:grid;gap:10px;margin-top:14px}
+.botao{display:block;text-align:center;text-decoration:none;font-weight:750;padding:14px 18px;border-radius:8px;background:var(--tomate);color:#fff;border:2px solid var(--tomate)}
+.botao:hover{background:#b92e1b;border-color:#b92e1b}
+.grupo:not(:first-child) .botao,.secundario{background:#fff;color:var(--cobalto);border-color:var(--cobalto)}
+.grupo:not(:first-child) .botao:hover,.secundario:hover{background:#e8eefb;border-color:var(--cobalto)}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.exemplo{margin:0;align-self:start}
+.exemplo figcaption{font-size:.9rem;color:var(--suave);margin-bottom:10px}
+.post{background:#fff;border:1px solid var(--linha);border-radius:4px 14px 14px 14px;overflow:hidden}
+.post svg{display:block;width:100%;height:auto;background:#dfe8fa}
+.post div{padding:16px 18px 18px}
+.post p{margin:0 0 6px}
+.post s{color:var(--suave)}
+.preco{font-size:1.7rem;font-weight:850;letter-spacing:-.03em;color:var(--tomate);line-height:1.2}
+.post .fim{color:var(--cobalto);margin:12px 0 0;font-weight:650}
+.regras{border-top:1px solid var(--linha);padding-top:26px}
+.regras h2{font-size:1.4rem;letter-spacing:-.02em;margin:0 0 12px}
+.regras dl{margin:0;display:grid;gap:16px}
+.regras dt{font-weight:750}
+.regras dd{margin:2px 0 0;color:var(--suave)}
+footer{background:var(--tinta);color:#dbe3f8;font-size:.9rem}
+footer div{max-width:1040px;margin:0 auto;padding:24px 20px 32px}
+footer p{margin:0 0 10px;max-width:70em}
+footer button{background:none;border:0;padding:8px 0;color:#fff;font:inherit;text-decoration:underline;cursor:pointer}
+#aviso{position:fixed;inset:auto 12px 12px;max-width:560px;margin:auto;background:#fff;border:2px solid var(--cobalto);border-radius:10px;padding:16px}
+#aviso p{margin:0 0 12px;font-size:.95rem}
+#aviso div{display:flex;gap:10px}
+#aviso button{flex:1;font:inherit;font-weight:700;padding:11px;border-radius:8px;border:2px solid var(--cobalto);background:#fff;color:var(--cobalto);cursor:pointer}
+@media(min-width:820px){
+  .pagina{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px 64px;padding:48px 32px 64px}
+  .regras{grid-column:1/-1}
+  .regras dl{grid-template-columns:repeat(3,1fr);gap:32px}
+}
+</style>
+</head>
+<body>
+<div class="azulejo" aria-hidden="true"></div>
+<main class="pagina">
+  <section>
+    <p class="marca">SuperOfertas</p>
+    <h1>Ofertas para a casa, escolhidas pelo desconto e pela nota.</h1>
+    <p class="chamada">Entre no grupo e receba ofertas de lojas do Mercado Livre com foto, preço e link. É grátis e você sai quando quiser.</p>
+    <div id="grupos">
+      <article class="grupo" data-grupo="casa">
+        <h2>Casa e Cozinha</h2>
+        <p>Panelas, organização, cama, banho e eletrodomésticos.</p>
+        <div class="botoes"></div>
+      </article>
+      <article class="grupo" data-grupo="variados">
+        <h2>Variados</h2>
+        <p>Um pouco de tudo: beleza, tecnologia, brinquedos e mais.</p>
+        <div class="botoes"></div>
+      </article>
+    </div>
+    <noscript><p><a href="https://t.me/+srHPrCPvQQY5M2Zh">Entrar no grupo Casa e Cozinha pelo Telegram</a></p></noscript>
+  </section>
+
+  <figure class="exemplo">
+    <figcaption>Exemplo ilustrativo de como a oferta chega</figcaption>
+    <div class="post">
+      <svg viewBox="0 0 360 200" role="img" aria-label="Desenho de uma panela">
+        <path d="M0 158h360v42H0z" fill="#c9d5ee"/>
+        <path d="M108 86h144v52a22 22 0 0 1-22 22H130a22 22 0 0 1-22-22z" fill="#1b3a9c"/>
+        <path d="M108 98H84a8 8 0 0 0 0 16h24M252 98h24a8 8 0 0 1 0 16h-24" fill="none" stroke="#1b3a9c" stroke-width="8"/>
+        <path d="M102 84c6-26 38-36 78-36s72 10 78 36z" fill="#4766c4"/><circle cx="180" cy="42" r="9" fill="#d63a25"/>
+      </svg>
+      <div>
+        <p><strong>Panela antiaderente com tampa</strong></p>
+        <p>De <s>R$ 150,00</s></p>
+        <p class="preco">Por R$ 89,90</p>
+        <p>Cupom: ative na página do produto</p>
+        <p class="fim">Pegar promoção</p>
+      </div>
+    </div>
+  </figure>
+
+  <section class="regras">
+    <h2>O que entra no grupo</h2>
+    <dl>
+      <div><dt>30% ou mais de desconto</dt><dd>Sobre o preço cheio informado no anúncio, já contando o cupom quando houver.</dd></div>
+      <div><dt>Nota 4,5 ou mais</dt><dd>Só produtos bem avaliados por quem já comprou.</dd></div>
+      <div><dt>Das 8h às 22h</dt><dd>São várias ofertas por dia. Se preferir, silencie o grupo e olhe quando quiser.</dd></div>
+    </dl>
+  </section>
+</main>
+<footer><div>
+  <p>Publicidade: os links são de afiliado. Se você comprar por eles, podemos receber comissão, e o preço não muda para você. Preços e estoque mudam sem aviso; vale o que estiver no site na hora da compra.</p>
+  <p>Página independente. Não é um canal oficial do Mercado Livre. A compra, o pagamento e a entrega são feitos no site deles.</p>
+  <p>Privacidade: esta página não pede nome, telefone nem e-mail. <span id="texto-medicao">Ela também não usa cookies de medição.</span></p>
+  <button id="rever" type="button" hidden>Rever cookies</button>
+</div></footer>
+<div id="aviso" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Podemos usar cookies da Meta para medir o resultado dos anúncios? O botão do grupo funciona de qualquer jeito.</p>
+  <div><button id="recusar" type="button">Recusar</button><button id="aceitar" type="button">Aceitar</button></div>
+</div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
